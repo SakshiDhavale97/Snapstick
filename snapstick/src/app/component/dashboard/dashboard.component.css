@@ -1,0 +1,100 @@
+ body {
+      margin: 0;
+      font-family: 'Segoe UI', sans-serif;
+      background-color: #f4f6f8;
+    }
+
+    /* Dashboard Navigation */
+    .dashboard-nav {
+      background-color: white;
+      color: white;
+      padding: 15px 30px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .dashboard-nav h1 {
+      margin: 0;
+      font-size: 24px;
+    }
+    .nav-links a {
+      color: white;
+      margin-left: 20px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    /* Main Container */
+    .container {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 30px;
+      padding: 40px;
+      max-width: 1200px;
+      margin: auto;
+    }
+
+    /* Profile Card */
+    .profile {
+      flex: 1 1 300px;
+      background-color: white;
+      padding: 20px;
+      border-radius: 12px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    }
+    .profile img {
+      width: 100px;
+      border-radius: 50%;
+      margin-bottom: 15px;
+    }
+
+    .profile h2 {
+      margin: 0;
+      font-size: 22px;
+      color: #333;
+    }
+
+    .profile p {
+      color: #666;
+      margin-top: 5px;
+    }
+
+/* Upload Form */
+    .upload-form {
+      flex: 2 1 600px;
+      background-color: white;
+      padding: 20px;
+      border-radius: 12px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    }
+
+    .upload-form h2 {
+      margin-top: 0;
+      color: #2ba7ee;
+    }
+
+    input[type="file"], textarea {
+      width: 100%;
+      margin: 15px 0;
+      padding: 10px;
+      border: 1px solid #ccc;
+      border-radius: 6px;
+      font-size: 16px;
+    }
+    button {
+      background-color: #2f9cf0;
+      color: white;
+      padding: 10px 20px;
+      border: none;
+      border-radius: 6px;
+      cursor: pointer;
+      font-size: 16px;
+    }
+
+    button:hover {
+      background-color: hsl(210, 74%, 50%);
+    }
+
+
+

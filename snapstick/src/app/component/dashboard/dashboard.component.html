@@ -1,0 +1,36 @@
+<p>dashboard works!</p>
+<div class="dashboard-nav">
+    <h1>My Dashboard</h1>
+    <div class="nav-links">
+        <a href="#">Home</a>
+        <a href="#">Profile</a>
+        <a href="#">Upload</a>
+        <a href="#">Logout</a>
+    </div>
+</div>
+
+<!-- Main Content -->
+<div class="container">
+
+    <!-- Profile Section -->
+    <div class="profile">
+        <img src="https://via.placeholder.com/100" alt="Profile Photo" />
+        <h2>John Doe</h2>
+        <p>Photographer & Explorer</p>
+    </div>
+    <!-- Photo Posts Section -->
+    <div class="upload-form">
+        <h2>Upload a New Photo</h2>
+        <form enctype="multipart/form-data">
+            <label for="photo">Choose a photo:</label>
+            <input type="file" id="photo" name="photo" accept="image/*" required />
+
+            <label for="description">Write a description:</label>
+            <textarea id="description" name="description" rows="4" placeholder="Describe your photo..."
+                required></textarea>
+
+            <button type="submit">Post</button>
+        </form>
+    </div>
+
+</div>

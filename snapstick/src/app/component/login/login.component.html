@@ -1,0 +1,15 @@
+<div class="login-container">
+    <h2>Login</h2>
+
+
+    <form id="loginForm" (ngSubmit)="login(loginForm)" #loginForm="ngForm">
+        <input type="text" id="username" placeholder="Username" required ngModel name="username" required minlength="3"
+            maxlength="20" pattern="[a-zA-Z0-9]+" />
+        <input type="password" id="password" placeholder="Password" required ngModel name="password" required
+            minlength="6" maxlength="20" pattern="[a-zA-Z0-9]+" />
+        <button type="submit">Login</button>
+    </form>
+
+
+    <p id="message"></p>
+</div>
